@@ -1,0 +1,1 @@
+import { USyncUser } from '../usync/index.js';
