@@ -1,7 +1,7 @@
 {
   "name": "orman-baileys",
   "type": "module",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Modded Baileys for Node.js: interactive messages, albums, channels, voice calls, RoseDB auth, multi-session, an MCP server and session safeguards",
   "license": "MIT",
   "author": "Orman",
