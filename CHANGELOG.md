@@ -1,8 +1,11 @@
 # Changelog
 
+## 1.2.2
+
+- `requestPairingCode` uses `ORMANXMD` unless you pass your own code (`null` and `""` also give `ORMANXMD`)
+
 ## 1.2.0
 
-- Pairing code is `ORMANXMD` by default; pass `null` to `requestPairingCode` for a random one
 - The package is now Orman Baileys (`orman-baileys`), with a new logo and banner
 - Root exports: `makeOrmanSocket`, `Browsers.orman`, `ORMAN`, `ORMAN_VERSION`
 - The menu sticker helper reads `media/orman.jpg`
