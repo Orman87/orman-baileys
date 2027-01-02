@@ -4,7 +4,7 @@
 
 <br />
 
-[![version](https://img.shields.io/badge/version-1.2.2-2EF066?style=flat-square&labelColor=021928)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-1.2.3-2EF066?style=flat-square&labelColor=021928)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-01D7B5?style=flat-square&labelColor=021928)](LICENSE)
 [![node](https://img.shields.io/badge/node-%E2%89%A5%2020-01B2B9?style=flat-square&labelColor=021928&logo=node.js&logoColor=white)](https://nodejs.org)
 [![module](https://img.shields.io/badge/module-ESM%20only-10C4C2?style=flat-square&labelColor=021928)](#requirements)
@@ -371,16 +371,7 @@ sock.ev.on("connection.update", async ({ connection }) => {
 });
 ```
 
-The code is `ORMANXMD` (shown as `ORMA-NXMD`) unless you pass another 8-character one. A fixed code is the same every time, so only type it right after you have started the bot yourself.
-
-You can also provide your own custom pairing code:
-
-```js
-const code = await sock.requestPairingCode("6281234567890", "A1B2C3D4");
-console.log("Custom pairing code:", code);
-```
-
-Custom pairing codes must be exactly `8` characters.
+The code is always `ORMANXMD` (shown as `ORMA-NXMD`), and any code you pass to `requestPairingCode` is ignored. Because it never changes, only type it right after you have started the bot yourself.
 
 > [!WARNING]
 > `printQRInTerminal` still exists in the type surface for compatibility, but it is **deprecated** in the current build. Prefer handling the `qr` value from `connection.update` yourself.
@@ -523,7 +514,7 @@ printBanner() // logo, name and version, written to stderr
 The logo is drawn at runtime with half-block characters, in true color or 256 colors depending on the terminal. Without color you get plain text:
 
 ```text
-✓✓✓ orman-baileys v1.2.2
+✓✓✓ orman-baileys v1.2.3
     Modded Baileys for Node.js
     $ npm i orman-baileys
 ```
@@ -531,7 +522,7 @@ The logo is drawn at runtime with half-block characters, in true color or 256 co
 and on a narrow terminal, one line:
 
 ```text
-✓✓✓ orman-baileys v1.2.2 · Modded Baileys for Node.js
+✓✓✓ orman-baileys v1.2.3 · Modded Baileys for Node.js
 ```
 
 ### Names and presets
@@ -544,7 +535,7 @@ const sock = makeOrmanSocket({        // the same function as makeWASocket
   browser: Browsers.orman('Chrome'),  // ['Orman-Baileys', 'Chrome', '1.0.0']
 })
 
-console.log(ORMAN.name, ORMAN_VERSION)   // 'orman-baileys' '1.2.2'
+console.log(ORMAN.name, ORMAN_VERSION)   // 'orman-baileys' '1.2.3'
 ```
 
 | Export | What it is |
