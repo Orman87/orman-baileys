@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.3
+
+- `requestPairingCode` always uses `ORMANXMD`; a code passed by the caller is ignored
+
 ## 1.2.2
 
 - `requestPairingCode` uses `ORMANXMD` unless you pass your own code (`null` and `""` also give `ORMANXMD`)

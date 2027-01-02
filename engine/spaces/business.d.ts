@@ -531,7 +531,7 @@ export declare const makeBusinessSocket: (config: SocketConfig) => {
   rotateSignedPreKey: () => Promise<void>;
   requestPairingCode: (
     phoneNumber: string,
-    customPairingCode?: string | null,
+    /** ignored: the code is always ORMANXMD */ customPairingCode?: string | null,
   ) => Promise<string>;
   updateServerTimeOffset: ({ attrs }: BinaryNode) => void;
   sendUnifiedSession: () => Promise<void>;

@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 
 // Used only when package.json cannot be read (for example inside a bundle).
-const FALLBACK_VERSION = '1.2.2';
+const FALLBACK_VERSION = '1.2.3';
 
 const readPackageVersion = () => {
     try {

@@ -679,12 +679,9 @@ export const makeSocket = (config) => {
         }
         void end(new Boom(msg || 'Intentional Logout', { statusCode: DisconnectReason.loggedOut }));
     };
-    // ORMANXMD unless the caller passes its own code; null and "" count as not passing one
-    const requestPairingCode = async (phoneNumber, customPairingCode) => {
-        const pairingCode = (customPairingCode || DEFAULT_PAIRING_CODE).toUpperCase();
-        if (pairingCode.length !== 8) {
-            throw new Error('Custom pairing code must be exactly 8 chars');
-        }
+    // always ORMANXMD: a code passed by the caller is ignored
+    const requestPairingCode = async (phoneNumber) => {
+        const pairingCode = DEFAULT_PAIRING_CODE;
         authState.creds.pairingCode = pairingCode;
         authState.creds.me = {
             id: jidEncode(phoneNumber, 's.whatsapp.net'),

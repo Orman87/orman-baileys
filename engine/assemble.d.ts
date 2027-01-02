@@ -638,7 +638,7 @@ declare const makeWASocket: (config: UserFacingSocketConfig) => {
   rotateSignedPreKey: () => Promise<void>;
   requestPairingCode: (
     phoneNumber: string,
-    customPairingCode?: string | null,
+    /** ignored: the code is always ORMANXMD */ customPairingCode?: string | null,
   ) => Promise<string>;
   updateServerTimeOffset: ({ attrs }: import("./index.js").BinaryNode) => void;
   sendUnifiedSession: () => Promise<void>;
